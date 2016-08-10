@@ -14,3 +14,6 @@ Freely licensing a map guarantees users the ability to use a map for any purpose
 
 ### How should maps be licensed to allow free use?
 The recommended license for Minecraft maps is the [Creative Commons BY-SA 4.0] (https://creativecommons.org/licenses/by-sa/4.0/legalcode). In short, this license permits *anyone* to use, adapt, remix, and share the map with others, with a few requirements. It requires that users give credit to the original map maker, and if they choose to share the map they must share it under the same license. This means that the map maker can use other people's changes if he wants. This license is recommended over other licenses because it is widely used and is translated to many languages.
+
+### How can I license my map under CC BY_SA 4.0?
+It is very easy to license your your work. All you need to do is include a license file like [this] (https://github.com/CardinalDevelopment/Test-Maps/blob/master/LICENSE) with your map.
