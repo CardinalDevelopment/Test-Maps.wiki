@@ -1,4 +1,4 @@
-s is a simple FAQ written with the purpose of explaining to map developers how licensing their maps benefits both them and the community.
+This is a simple FAQ written with the purpose of explaining to map developers how licensing their maps benefits both them and the community.
 
 ### What is a license?
 A license is simply a permission to use something. All intellectual property (including Minecraft maps) can be licensed to other people to use, adapt, remix, and share.
